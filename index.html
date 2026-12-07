@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books — книги, які варто прочитати</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Books</h1>
+    <p>Невелика добірка книг української та світової літератури з коротким описом.</p>
+    <nav>
+      <a href="#catalog">Каталог</a>
+      <a href="#about">Про сайт</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="catalog">
+    <h2>Каталог</h2>
+    <ul class="shelf">
+      <li class="book" style="--c:#1d6f8f"><span class="spine"></span><div class="info"><h3>Кобзар</h3><p class="author">Тарас Шевченко</p><p>Збірка поезій, що стала основою нової української літератури.</p></div></li>
+      <li class="book" style="--c:#8f3b1d"><span class="spine"></span><div class="info"><h3>Тіні забутих предків</h3><p class="author">Михайло Коцюбинський</p><p>Повість про кохання Івана й Марічки на тлі гуцульських повір'їв.</p></div></li>
+      <li class="book" style="--c:#2f7d4f"><span class="spine"></span><div class="info"><h3>Лісова пісня</h3><p class="author">Леся Українка</p><p>Драма-феєрія про Мавку, любов і боротьбу людського з вічним.</p></div></li>
+      <li class="book" style="--c:#6a3d9a"><span class="spine"></span><div class="info"><h3>Маленький принц</h3><p class="author">Антуан де Сент-Екзюпері</p><p>Філософська казка про дружбу, відповідальність і справжні цінності.</p></div></li>
+      <li class="book" style="--c:#b8860b"><span class="spine"></span><div class="info"><h3>1984</h3><p class="author">Джордж Орвелл</p><p>Антиутопія про тоталітарне суспільство й контроль над думками.</p></div></li>
+      <li class="book" style="--c:#14213d"><span class="spine"></span><div class="info"><h3>Гаррі Поттер і філософський камінь</h3><p class="author">Джоан Роулінг</p><p>Перша книга про хлопчика, який дізнається, що він чарівник.</p></div></li>
+    </ul>
+  </section>
+
+  <section id="about">
+    <h2>Про сайт</h2>
+    <p>Це навчальний сайт, створений на HTML і CSS та опублікований через GitHub Pages. Він показує, як з кількох файлів зробити сторінку, доступну всім за посиланням.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакти</h2>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Надіслано';">
+      <label>Ім'я <input type="text" name="name" required></label>
+      <label>Повідомлення <textarea name="msg" rows="4" required></textarea></label>
+      <button type="submit">Надіслати</button>
+    </form>
+  </section>
+</main>
+
+<footer>© 2026 Books · Навчальний проєкт</footer>
+</body>
+</html>
